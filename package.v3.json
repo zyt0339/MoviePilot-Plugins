@@ -29,5 +29,18 @@
       "v1.0.0": "首次发布：支持站内信标题精确和星号通配过滤，提供默认规则与示例，保留原消息日志。"
     },
     "release": true
+  },
+  "HDChinaPiecesHashSeed": {
+    "name": "瓷器辅种",
+    "description": "调用pieces-hash 辅种api自动辅种，支持延时取种,成功失败缓存,失败重试",
+    "labels": "做种",
+    "version": "1.0.0",
+    "icon": "hdchina.jpg",
+    "author": "zyt0339",
+    "level": 2,
+    "history": {
+      "v1.0.0": "首次发布瓷器辅种。"
+    },
+    "system_version": ">=3.0.0"
   }
 }
