@@ -1,0 +1,133 @@
+{
+  "name": "NightBloom",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 0,
+      "name": "Wilted",
+      "privilege": "分享率低于 0.40 时的降级状态：禁止下载、上传与发送邀请，直到分享率恢复后的下一次每日检查"
+    },
+    {
+      "id": 1,
+      "name": "Sprout",
+      "ratio": 0.4
+    },
+    {
+      "id": 2,
+      "name": "Seedling",
+      "interval": "P14D",
+      "uploaded": "250 GiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 3,
+      "name": "Bud",
+      "interval": "P30D",
+      "uploaded": "1 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 4,
+      "name": "Sapling",
+      "interval": "P60D",
+      "uploaded": "2 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 5,
+      "name": "Bloom",
+      "interval": "P60D",
+      "uploaded": "5 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 6,
+      "name": "Moonflower",
+      "interval": "P90D",
+      "uploaded": "20 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 7,
+      "name": "Night Queen",
+      "interval": "P180D",
+      "uploaded": "50 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 8,
+      "name": "Crown",
+      "interval": "P1Y",
+      "uploaded": "75 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 9,
+      "name": "Evergreen",
+      "interval": "P1Y",
+      "uploaded": "100 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 10,
+      "name": "Monarch",
+      "interval": "P2Y",
+      "uploaded": "150 TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 200,
+      "name": "Greenhouse",
+      "groupType": "manager",
+      "privilege": "站点自有压制组成员，由 staff 授予"
+    },
+    {
+      "id": 201,
+      "name": "Gardener",
+      "groupType": "manager",
+      "privilege": "被信任可以带来资源的成员，由 staff 授予"
+    },
+    {
+      "id": 202,
+      "name": "Grove Keeper",
+      "groupType": "manager",
+      "privilege": "长期成员，由 staff 担保"
+    },
+    {
+      "id": 203,
+      "name": "Botanist",
+      "groupType": "manager",
+      "privilege": "Staff：发布详情维护"
+    },
+    {
+      "id": 204,
+      "name": "Groundskeeper",
+      "groupType": "manager",
+      "privilege": "Staff：发布维护"
+    },
+    {
+      "id": 205,
+      "name": "Warden",
+      "groupType": "manager",
+      "privilege": "Staff：发布审核、举报与内容管理"
+    },
+    {
+      "id": 206,
+      "name": "Head Gardener",
+      "groupType": "manager",
+      "privilege": "Staff：站点设置"
+    },
+    {
+      "id": 207,
+      "name": "Moonkeeper",
+      "groupType": "manager",
+      "privilege": "Sysop"
+    },
+    {
+      "id": 208,
+      "name": "Firefly",
+      "groupType": "manager",
+      "privilege": "站点机器人账号"
+    }
+  ]
+}

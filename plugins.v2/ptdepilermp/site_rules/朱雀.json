@@ -12,7 +12,7 @@
       "name": "结丹",
       "privilege": "无",
       "interval": "P5W",
-      "downloaded": "10GiB",
+      "downloaded": "10GB",
       "ratio": 2
     },
     {
@@ -20,7 +20,7 @@
       "name": "元婴",
       "privilege": "无",
       "interval": "P10W",
-      "downloaded": "25GiB",
+      "downloaded": "25GB",
       "ratio": 2
     },
     {
@@ -28,7 +28,7 @@
       "name": "出窍",
       "privilege": "无",
       "interval": "P15W",
-      "downloaded": "50GiB",
+      "downloaded": "50GB",
       "ratio": 2
     },
     {
@@ -36,7 +36,7 @@
       "name": "炼虚",
       "privilege": "无",
       "interval": "P20W",
-      "downloaded": "100GiB",
+      "downloaded": "100GB",
       "ratio": 2
     },
     {
@@ -44,7 +44,7 @@
       "name": "合体",
       "privilege": "无",
       "interval": "P25W",
-      "downloaded": "200GiB",
+      "downloaded": "200GB",
       "ratio": 4
     },
     {
@@ -52,7 +52,7 @@
       "name": "大乘",
       "privilege": "无",
       "interval": "P30W",
-      "downloaded": "300GiB",
+      "downloaded": "300GB",
       "ratio": 6
     },
     {
@@ -60,7 +60,7 @@
       "name": "真仙",
       "privilege": "无",
       "interval": "P35W",
-      "downloaded": "400GiB",
+      "downloaded": "400GB",
       "ratio": 8
     }
   ]

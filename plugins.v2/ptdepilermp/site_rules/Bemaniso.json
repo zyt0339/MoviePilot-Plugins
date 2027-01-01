@@ -8,11 +8,16 @@
     },
     {
       "id": 2,
-      "name": "Member"
+      "name": "Member",
+      "uploaded": "10GB",
+      "ratio": 0.7
     },
     {
       "id": 3,
-      "name": "Power User"
+      "name": "Power User",
+      "interval": "P2W",
+      "uploaded": "25GB",
+      "ratio": 1.05
     }
   ]
 }

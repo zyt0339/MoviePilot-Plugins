@@ -3,12 +3,71 @@
   "is_dead": false,
   "levels": [
     {
+      "id": 0,
+      "name": "Leech",
+      "privilege": "无法下载新种子"
+    },
+    {
       "id": 1,
-      "name": "User"
+      "name": "User",
+      "ratio": 0.6
     },
     {
       "id": 2,
-      "name": "Power User"
+      "name": "PowerUser",
+      "interval": "P30D",
+      "uploaded": "1TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 3,
+      "name": "SuperUser",
+      "privilege": "每月 1 个免费令牌（需 31 天内访问过站点，最多累积 10 个）",
+      "interval": "P60D",
+      "uploaded": "5TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 4,
+      "name": "ExtremeUser",
+      "privilege": "发布免审核；每月 2 个免费令牌（需 31 天内访问过站点，最多累积 10 个）",
+      "interval": "P90D",
+      "uploaded": "20TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 5,
+      "name": "InsaneUser",
+      "privilege": "发布免审核；每月 3 个免费令牌（需 31 天内访问过站点，最多累积 10 个）",
+      "interval": "P180D",
+      "uploaded": "50TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 6,
+      "name": "Veteran",
+      "privilege": "发布免审核；全站免费下载",
+      "interval": "P365D",
+      "uploaded": "100TiB",
+      "ratio": 0.4
+    },
+    {
+      "id": 7,
+      "name": "Seeder",
+      "privilege": "发布免审核；免自动 H&R 警告；每月 2 个免费令牌（需 31 天内访问过站点，最多累积 10 个）",
+      "interval": "P30D",
+      "ratio": 0.4,
+      "seedingSize": "5TiB",
+      "averageSeedingTime": "P30D"
+    },
+    {
+      "id": 8,
+      "name": "Archivist",
+      "privilege": "发布免审核；免自动 H&R 警告；全站免费下载",
+      "interval": "P90D",
+      "ratio": 0.4,
+      "seedingSize": "10TiB",
+      "averageSeedingTime": "P60D"
     }
   ]
 }

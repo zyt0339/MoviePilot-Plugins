@@ -1,0 +1,138 @@
+{
+  "name": "Samaritano",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Leech",
+      "privilege": "初始组；ratio 跌破 1.00 且 buffer 为负时会被降回该组"
+    },
+    {
+      "id": 2,
+      "name": "User",
+      "privilege": "3 下载槽、可上传种子、可发邀请",
+      "ratio": 0.4
+    },
+    {
+      "id": 3,
+      "name": "Habitante",
+      "privilege": "15 下载槽",
+      "interval": "P1M",
+      "uploaded": "1TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P7D"
+    },
+    {
+      "id": 4,
+      "name": "Benfeitor",
+      "privilege": "25 下载槽",
+      "interval": "P4M",
+      "uploaded": "5TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P7D"
+    },
+    {
+      "id": 5,
+      "name": "Protetor",
+      "privilege": "25 下载槽",
+      "interval": "P5M",
+      "uploaded": "10TiB",
+      "ratio": 1.5,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P1M"
+    },
+    {
+      "id": 6,
+      "name": "Sentinela",
+      "privilege": "30 下载槽",
+      "interval": "P6M",
+      "uploaded": "25TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P1M"
+    },
+    {
+      "id": 7,
+      "name": "Bom-Samaritano",
+      "privilege": "60 下载槽、Freeleech",
+      "interval": "P1Y",
+      "uploaded": "50TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P1M"
+    },
+    {
+      "id": 8,
+      "name": "Guardião",
+      "privilege": "80 下载槽、Freeleech、双倍上传、免 HnR 警告",
+      "interval": "P12M",
+      "uploaded": "75TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P1M2W1D"
+    },
+    {
+      "id": 9,
+      "name": "Veterano",
+      "privilege": "无限下载槽、Freeleech、双倍上传、免 HnR 警告、可绕过种子审核",
+      "interval": "P1Y",
+      "uploaded": "100TiB",
+      "ratio": 1,
+      "averageSeedingTime": "P1M2W1D"
+    },
+    {
+      "id": 10,
+      "name": "Colaborador Junior",
+      "privilege": "40 下载槽",
+      "interval": "P1M",
+      "uploaded": "5TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P7D",
+      "uploads": 50
+    },
+    {
+      "id": 11,
+      "name": "Colaborador Pleno",
+      "privilege": "50 下载槽、双倍上传",
+      "interval": "P6M",
+      "uploaded": "10TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P7D",
+      "uploads": 150
+    },
+    {
+      "id": 12,
+      "name": "Colaborador Senior",
+      "privilege": "60 下载槽、Freeleech、双倍上传",
+      "interval": "P12M",
+      "uploaded": "25TiB",
+      "ratio": 1,
+      "seedingSize": "1.5GiB",
+      "averageSeedingTime": "P1M2W1D",
+      "uploads": 300
+    },
+    {
+      "id": 13,
+      "name": "Cultivador",
+      "privilege": "无限下载槽、Freeleech、双倍上传、免 HnR 警告、可绕过种子审核",
+      "interval": "P1M",
+      "uploaded": "200TiB",
+      "ratio": 1,
+      "seedingSize": "5TiB",
+      "averageSeedingTime": "P1M"
+    },
+    {
+      "id": 14,
+      "name": "Arquivista",
+      "privilege": "无限下载槽、Freeleech、双倍上传、免 HnR 警告、可绕过种子审核",
+      "interval": "P1M",
+      "ratio": 1,
+      "seedingSize": "30TiB",
+      "averageSeedingTime": "P1M"
+    }
+  ]
+}

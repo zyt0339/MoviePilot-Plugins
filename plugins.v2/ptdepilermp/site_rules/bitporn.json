@@ -5,47 +5,47 @@
     {
       "id": 1,
       "name": "User",
-      "privilege": "新用户默认等级；下载队列5个，可以发布种子"
+      "privilege": "新用户默认等级；下载、上传、聊天、求种"
     },
     {
       "id": 2,
       "name": "PowerUser",
-      "privilege": "下载队列10个，可以发布种子，可以寄出邀请",
+      "privilege": "可发送邀请",
       "interval": "P1M",
       "uploaded": "1TiB"
     },
     {
       "id": 3,
       "name": "SuperUser",
-      "privilege": "下载队列20个，可以发布种子，可以寄出邀请",
+      "privilege": "专属等级图标，可发送邀请",
       "interval": "P2M",
       "uploaded": "5TiB"
     },
     {
       "id": 4,
       "name": "ExtremeUser",
-      "privilege": "下载队列30个，直接发布种子，可以寄出邀请",
+      "privilege": "更多同时求种名额，直接发布种子，可发送邀请",
       "interval": "P3M",
       "uploaded": "20TiB"
     },
     {
       "id": 5,
       "name": "InsaneUser",
-      "privilege": "下载队列40个，直接发布种子，可以寄出邀请",
+      "privilege": "可编辑种子，直接发布种子，可发送邀请",
       "interval": "P6M",
       "uploaded": "50TiB"
     },
     {
       "id": 6,
       "name": "Veteran",
-      "privilege": "下载队列50个，全局免费，直接发布种子，可以寄出邀请，可以无视H&R",
+      "privilege": "H&R 豁免，用户名特效，直接发布种子，可发送邀请",
       "interval": "P12M",
       "uploaded": "100TiB"
     },
     {
       "id": 7,
       "name": "Seeder",
-      "privilege": "下载队列80个，直接发布种子，可以寄出邀请，可以无视H&R",
+      "privilege": "持有等级期间 H&R 豁免，自定义头衔",
       "interval": "P1M",
       "seedingSize": "5TiB",
       "averageSeedingTime": "P1M"
@@ -53,19 +53,62 @@
     {
       "id": 8,
       "name": "Archivist",
-      "privilege": "下载队列无限，全局免费，直接发布种子，可以寄出邀请，可以无视H&R",
+      "privilege": "H&R 豁免，专属头像框，每季 1 枚全局 H&R 豁免令牌",
       "interval": "P3M",
       "seedingSize": "10TiB",
       "averageSeedingTime": "P2M"
     },
     {
       "id": 9,
-      "name": "Wizard",
-      "privilege": "下载队列无限，全局免费，直接发布种子，可以寄出邀请，可以无视H&R，双倍上传",
+      "name": "BitPornMaster",
+      "nameAka": [
+        "Wizard"
+      ],
+      "privilege": "H&R 豁免，双倍上传，专属皇冠徽章",
       "interval": "P3Y",
       "ratio": 20,
       "seedingSize": "500TiB",
       "averageSeedingTime": "P3M19DT12H"
+    },
+    {
+      "id": 100,
+      "name": "Supporter",
+      "groupType": "vip"
+    },
+    {
+      "id": 200,
+      "name": "Uploader",
+      "groupType": "manager"
+    },
+    {
+      "id": 201,
+      "name": "Advisor",
+      "groupType": "manager"
+    },
+    {
+      "id": 202,
+      "name": "Trustee",
+      "groupType": "manager"
+    },
+    {
+      "id": 203,
+      "name": "Torrent Moderator",
+      "groupType": "manager"
+    },
+    {
+      "id": 204,
+      "name": "Moderator",
+      "groupType": "manager"
+    },
+    {
+      "id": 205,
+      "name": "Administrator",
+      "groupType": "manager"
+    },
+    {
+      "id": 206,
+      "name": "Owner",
+      "groupType": "manager"
     }
   ]
 }

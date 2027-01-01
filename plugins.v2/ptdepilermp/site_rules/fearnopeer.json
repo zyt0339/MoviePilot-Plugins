@@ -3,70 +3,88 @@
   "is_dead": true,
   "levels": [
     {
+      "id": 0,
+      "name": "Leech",
+      "privilege": "下载槽 0；可上传种子"
+    },
+    {
       "id": 1,
       "name": "User",
-      "privilege": "新用户默认等级；下载队列10个，可以发布种子"
+      "privilege": "下载槽 7；可上传种子",
+      "ratio": 0.8
     },
     {
       "id": 2,
       "name": "PowerUser",
-      "privilege": "下载队列20个，可以发布种子，可以寄出邀请",
+      "privilege": "下载槽 13；可上传种子；可发送邀请",
       "interval": "P1M",
-      "uploaded": "1TiB"
+      "uploaded": "1TiB",
+      "ratio": 0.8
     },
     {
       "id": 3,
       "name": "SuperUser",
-      "privilege": "下载队列30个，直接发布种子，可以寄出邀请",
+      "privilege": "下载槽 17；可上传种子；可发送邀请；可绕过种子审核（Torrent moderation bypass）",
       "interval": "P2M",
-      "uploaded": "5TiB"
+      "uploaded": "5TiB",
+      "ratio": 0.8
     },
     {
       "id": 4,
       "name": "ExtremeUser",
-      "privilege": "下载队列40个，直接发布种子，可以寄出邀请",
+      "privilege": "下载槽 25；可上传种子；可发送邀请；可绕过种子审核（Torrent moderation bypass）",
       "interval": "P3M",
-      "uploaded": "20TiB"
+      "uploaded": "20TiB",
+      "ratio": 0.8,
+      "seedingSize": "1.5TiB",
+      "uploads": 5
     },
     {
       "id": 5,
       "name": "InsaneUser",
-      "privilege": "下载队列50个，直接发布种子，可以寄出邀请",
+      "privilege": "下载槽 30；可上传种子；可发送邀请；可绕过种子审核（Torrent moderation bypass）",
       "interval": "P6M",
-      "uploaded": "50TiB"
+      "uploaded": "50TiB",
+      "ratio": 0.8,
+      "seedingSize": "1.5TiB",
+      "uploads": 5
     },
     {
       "id": 6,
       "name": "Seeder",
-      "privilege": "下载队列60个，直接发布种子，可以寄出邀请，可以无视H&R",
-      "interval": "P1M",
-      "seedingSize": "5TiB",
-      "averageSeedingTime": "P30D"
+      "privilege": "下载槽 70；可上传种子；可发送邀请；免疫自动 H&R 警告；可绕过种子审核（Torrent moderation bypass）",
+      "interval": "P2M",
+      "ratio": 0.8,
+      "seedingSize": "16TiB",
+      "averageSeedingTime": "P1M"
     },
     {
       "id": 7,
       "name": "Curator",
-      "privilege": "下载队列60个，直接发布种子，可以寄出邀请，可以无视H&R",
+      "privilege": "下载槽 70；可上传种子；可发送邀请；免疫自动 H&R 警告；可绕过种子审核（Torrent moderation bypass）",
       "interval": "P2M",
-      "seedingSize": "10TiB",
-      "averageSeedingTime": "P60D"
+      "ratio": 0.8,
+      "seedingSize": "16TiB",
+      "averageSeedingTime": "P2M"
     },
     {
       "id": 8,
       "name": "Veteran",
-      "privilege": "下载队列60个，直接发布种子，可以寄出邀请，可以无视H&R",
-      "interval": "P12M",
+      "privilege": "下载槽 70；可上传种子；可发送邀请；Freeleech；免疫自动 H&R 警告；可绕过种子审核（Torrent moderation bypass）",
+      "interval": "P1Y",
       "uploaded": "100TiB",
+      "ratio": 0.8,
       "seedingSize": "5TiB",
-      "averageSeedingTime": "P30D"
+      "averageSeedingTime": "P1M"
     },
     {
       "id": 9,
       "name": "Archivist",
-      "privilege": "下载队列60个，直接发布种子，可以寄出邀请，可以无视H&R，双倍上传",
+      "privilege": "下载槽 75；可上传种子；可发送邀请；Freeleech；Double upload；免疫自动 H&R 警告；可绕过种子审核（Torrent moderation bypass）",
       "interval": "P3M",
+      "ratio": 0.8,
       "seedingSize": "20TiB",
-      "averageSeedingTime": "P90D"
+      "averageSeedingTime": "P3M"
     }
   ]
 }

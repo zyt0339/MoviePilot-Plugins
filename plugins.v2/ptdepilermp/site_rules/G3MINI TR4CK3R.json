@@ -1,0 +1,91 @@
+{
+  "name": "G3MINI TR4CK3R",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Newbie",
+      "privilege": "10 下载槽；可上传种子；可发送邀请"
+    },
+    {
+      "id": 2,
+      "name": "Leech",
+      "privilege": "1 下载槽；可上传种子；可发送邀请"
+    },
+    {
+      "id": 3,
+      "name": "Geminien",
+      "privilege": "10 下载槽；可上传种子；可发送邀请"
+    },
+    {
+      "id": 4,
+      "name": "PowerUser",
+      "nameAka": [
+        "Power User"
+      ],
+      "privilege": "无限下载槽；可上传种子；可发送邀请",
+      "interval": "P1M",
+      "uploaded": "1TiB",
+      "ratio": 0.75
+    },
+    {
+      "id": 5,
+      "name": "SuperUser",
+      "nameAka": [
+        "Super User"
+      ],
+      "privilege": "无限下载槽；可上传种子；可发送邀请",
+      "interval": "P2M",
+      "uploaded": "5TiB",
+      "ratio": 1
+    },
+    {
+      "id": 6,
+      "name": "ExtremeUser",
+      "nameAka": [
+        "Extreme User"
+      ],
+      "privilege": "无限下载槽；可上传种子；可发送邀请",
+      "interval": "P3M",
+      "uploaded": "20TiB",
+      "ratio": 1
+    },
+    {
+      "id": 7,
+      "name": "InsaneUser",
+      "nameAka": [
+        "Insane User"
+      ],
+      "privilege": "无限下载槽；可上传种子；可发送邀请",
+      "interval": "P6M",
+      "uploaded": "50TiB",
+      "ratio": 1
+    },
+    {
+      "id": 8,
+      "name": "Veteran",
+      "privilege": "无限下载槽；可上传种子；可发送邀请；Freeleech",
+      "interval": "P1Y",
+      "uploaded": "100TiB",
+      "ratio": 1.5
+    },
+    {
+      "id": 9,
+      "name": "Seeder",
+      "privilege": "无限下载槽；可上传种子；可发送邀请",
+      "interval": "P1M",
+      "ratio": 1,
+      "seedingSize": "5TiB",
+      "averageSeedingTime": "P1M"
+    },
+    {
+      "id": 10,
+      "name": "Archivist",
+      "privilege": "无限下载槽；可上传种子；可发送邀请；Freeleech；免疫 H&R；可绕过种子审核",
+      "interval": "P6M",
+      "ratio": 1,
+      "seedingSize": "10TiB",
+      "averageSeedingTime": "P2M"
+    }
+  ]
+}

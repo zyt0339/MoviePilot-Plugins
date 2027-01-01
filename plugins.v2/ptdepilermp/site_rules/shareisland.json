@@ -5,55 +5,69 @@
     {
       "id": 1,
       "name": "User",
-      "privilege": "4下载槽",
+      "privilege": "4下载槽；可上传种子；可发起/满足 UPLOAD 请求",
       "ratio": 0.4
     },
     {
       "id": 2,
-      "name": "ShareUser",
-      "privilege": "8下载槽",
+      "name": "Navigatore",
+      "privilege": "8下载槽；可上传种子；可发起/满足 UPLOAD 请求；可只读访问论坛私有 Tracker 区",
       "interval": "P1M",
-      "uploaded": "1TiB"
+      "uploaded": "150GiB",
+      "ratio": 0.4
     },
     {
       "id": 3,
-      "name": "SuperUser",
-      "privilege": "10下载槽",
+      "name": "Corsaro",
+      "privilege": "16下载槽；可上传种子；可发送邀请；可发起/满足 UPLOAD 请求；可访问论坛私有 Tracker 区；可访问论坛官方邀请区",
       "interval": "P2M",
-      "uploaded": "5TiB"
+      "uploaded": "500GiB",
+      "ratio": 0.4,
+      "seedingSize": "250GiB",
+      "averageSeedingTime": "P1W"
     },
     {
       "id": 4,
-      "name": "ExtremeUser",
-      "privilege": "自动通过候选 无限下载槽",
+      "name": "Contrabbandiere",
+      "privilege": "24下载槽；可上传种子；可发送邀请；可发起/满足 UPLOAD 请求；可访问论坛私有 Tracker 区；可访问论坛官方邀请区",
       "interval": "P3M",
-      "uploaded": "20TiB"
+      "uploaded": "1TiB",
+      "ratio": 0.4,
+      "seedingSize": "500GiB",
+      "averageSeedingTime": "P2W"
     },
     {
       "id": 5,
-      "name": "InsaneUser",
+      "name": "Filibustiere",
+      "privilege": "无限下载槽；可上传种子；可发送邀请；可发起/满足 UPLOAD 请求；可访问论坛私有 Tracker 区；可访问论坛官方邀请区",
       "interval": "P6M",
-      "uploaded": "50TiB"
+      "uploaded": "2TiB",
+      "ratio": 0.6,
+      "seedingSize": "1TiB",
+      "averageSeedingTime": "P1M",
+      "uploads": 1
     },
     {
       "id": 6,
-      "name": "Veteran",
-      "interval": "P12M",
-      "uploaded": "100TiB"
+      "name": "Nostromo",
+      "privilege": "无限下载槽；可上传种子；可发送邀请；可发起/满足 UPLOAD 请求；可访问论坛私有 Tracker 区；可访问论坛官方邀请区；Global Freeleech",
+      "interval": "P9M",
+      "uploaded": "5TiB",
+      "ratio": 0.8,
+      "seedingSize": "2TiB",
+      "averageSeedingTime": "P3M",
+      "uploads": 5
     },
     {
       "id": 7,
-      "name": "ShareArchivist",
-      "interval": "P1M",
-      "seedingSize": "5TiB",
-      "averageSeedingTime": "P30D"
-    },
-    {
-      "id": 8,
-      "name": "Seeder",
-      "interval": "P3M",
-      "seedingSize": "10TiB",
-      "averageSeedingTime": "P60D"
+      "name": "Lupo di Mare",
+      "privilege": "无限下载槽；可上传种子；可发送邀请；可发起/满足 UPLOAD 请求；可访问论坛私有 Tracker 区；可访问论坛官方邀请区；Global Freeleech；免疫 H&R",
+      "interval": "P1Y",
+      "uploaded": "10TiB",
+      "ratio": 1,
+      "seedingSize": "3TiB",
+      "averageSeedingTime": "P6M",
+      "uploads": 15
     }
   ]
 }

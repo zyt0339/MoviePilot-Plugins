@@ -30,7 +30,7 @@
       ],
       "privilege": "Elite User及以上用户封存账号后不会被删除。",
       "interval": "P8W",
-      "downloaded": "150GB",
+      "downloaded": "120GB",
       "ratio": 1.55,
       "seedingBonus": 80000
     },
@@ -42,7 +42,7 @@
       ],
       "privilege": "得到两个邀请名额；可以在做种/下载/发布的时候选择匿名模式。",
       "interval": "P15W",
-      "downloaded": "500GB",
+      "downloaded": "300GB",
       "ratio": 2.05,
       "seedingBonus": 150000
     },
@@ -54,7 +54,7 @@
       ],
       "privilege": "可以查看普通日志。",
       "interval": "P25W",
-      "downloaded": "750GB",
+      "downloaded": "500GB",
       "ratio": 2.55,
       "seedingBonus": 250000
     },
@@ -67,7 +67,7 @@
       "isKept": true,
       "privilege": "免除增量考核；得到三个邀请名额；可以查看其它用户的评论、帖子历史。Veteran User及以上用户会永远保留账号。",
       "interval": "P40W",
-      "downloaded": "1.5TB",
+      "downloaded": "750GB",
       "ratio": 3.05,
       "seedingBonus": 400000
     },
@@ -80,7 +80,7 @@
       "isKept": true,
       "privilege": "可以更新过期的外部信息；可以查看Extreme User论坛。",
       "interval": "P60W",
-      "downloaded": "3TB",
+      "downloaded": "1TB",
       "ratio": 3.55,
       "seedingBonus": 600000
     },
@@ -93,20 +93,20 @@
       "isKept": true,
       "privilege": "得到五个邀请名额。",
       "interval": "P80W",
-      "downloaded": "5TB",
+      "downloaded": "1.5TB",
       "ratio": 4.05,
       "seedingBonus": 800000
     },
     {
       "id": 9,
-      "name": "HDtime Master",
+      "name": "Nexus Master",
       "nameAka": [
         "骨灰"
       ],
       "isKept": true,
       "privilege": "得到十个邀请名额。",
       "interval": "P100W",
-      "downloaded": "10TB",
+      "downloaded": "3TB",
       "ratio": 4.55,
       "seedingBonus": 1000000
     }

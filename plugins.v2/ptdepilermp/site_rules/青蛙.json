@@ -41,7 +41,7 @@
             1,
             4
           ],
-          "downloaded": 161061273600
+          "downloaded": "150GiB"
         }
       ]
     },
@@ -66,7 +66,7 @@
             1,
             4.5
           ],
-          "downloaded": 322122547200
+          "downloaded": "300GiB"
         }
       ]
     },
@@ -91,7 +91,7 @@
             1,
             5
           ],
-          "downloaded": 1099511627776
+          "downloaded": "1TiB"
         }
       ]
     },
@@ -116,7 +116,7 @@
             1,
             5.5
           ],
-          "downloaded": 2199023255552
+          "downloaded": "2TiB"
         }
       ]
     },
@@ -142,7 +142,7 @@
             1,
             6
           ],
-          "downloaded": 4398046511104
+          "downloaded": "4TiB"
         }
       ]
     },
@@ -168,7 +168,7 @@
             1,
             6.5
           ],
-          "downloaded": 8796093022208
+          "downloaded": "8TiB"
         }
       ]
     },
@@ -194,7 +194,7 @@
             1,
             7
           ],
-          "downloaded": 17592186044416
+          "downloaded": "16TiB"
         }
       ]
     },

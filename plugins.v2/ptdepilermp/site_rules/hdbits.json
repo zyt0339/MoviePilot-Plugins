@@ -14,7 +14,6 @@
       "id": 2,
       "name": "1080p",
       "privilege": "As 1080i",
-      "interval": "P4W",
       "downloaded": "500GB",
       "ratio": 1.4
     },
@@ -22,7 +21,6 @@
       "id": 3,
       "name": "UHD",
       "privilege": "As 1080i",
-      "interval": "P4W",
       "downloaded": "500GB",
       "ratio": 2.5
     }

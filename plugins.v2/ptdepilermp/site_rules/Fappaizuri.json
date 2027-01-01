@@ -4,8 +4,92 @@
   "levels": [
     {
       "id": 1,
-      "name": "User",
-      "privilege": "默认等级"
+      "name": "Flat Chested",
+      "privilege": "同时下载数 5"
+    },
+    {
+      "id": 2,
+      "name": "Modest Mounds",
+      "privilege": "同时下载数 10",
+      "interval": "P30D",
+      "downloaded": "100GB",
+      "uploaded": "50GB",
+      "ratio": 1,
+      "bonus": 5000
+    },
+    {
+      "id": 3,
+      "name": "Well Endowed",
+      "privilege": "同时下载数 15；升级时获得 1 个邀请",
+      "interval": "P60D",
+      "downloaded": "200GB",
+      "uploaded": "100GB",
+      "ratio": 1.1,
+      "bonus": 15000,
+      "uploads": 10
+    },
+    {
+      "id": 4,
+      "name": "Bombshell",
+      "privilege": "同时下载数 25",
+      "interval": "P120D",
+      "downloaded": "500GB",
+      "uploaded": "2TB",
+      "ratio": 1.5,
+      "bonus": 35000,
+      "uploads": 50
+    },
+    {
+      "id": 5,
+      "name": "Top Heavy",
+      "privilege": "同时下载数 35",
+      "interval": "P365D",
+      "downloaded": "800GB",
+      "uploaded": "4TB",
+      "ratio": 2,
+      "bonus": 75000,
+      "uploads": 100
+    },
+    {
+      "id": 6,
+      "name": "Titty Monster",
+      "privilege": "同时下载数 50；升级时获得 10 个邀请",
+      "interval": "P420D",
+      "downloaded": "1.2TB",
+      "uploaded": "8TB",
+      "ratio": 2.5,
+      "bonus": 200000,
+      "uploads": 200
+    },
+    {
+      "id": 100,
+      "name": "VIP",
+      "groupType": "vip",
+      "privilege": "同时下载数不限；下载免费"
+    },
+    {
+      "id": 200,
+      "name": "Torrent Celery",
+      "groupType": "manager",
+      "privilege": "由管理组选出；同时下载数不限"
+    },
+    {
+      "id": 201,
+      "name": "Recruiter",
+      "groupType": "manager",
+      "privilege": "由管理组选出；同时下载数不限"
+    },
+    {
+      "id": 202,
+      "name": "Uploader",
+      "groupType": "manager",
+      "privilege": "每周至少发布 10 个种子；同时下载数不限"
+    },
+    {
+      "id": 203,
+      "name": "Editor",
+      "groupType": "manager",
+      "privilege": "可编辑站点内容；同时下载数不限"
     }
   ]
 }

@@ -96,6 +96,7 @@ class RequirementTest(unittest.TestCase):
     """验证等级匹配、阈值、三态和缺口算法。"""
 
     def test_size_units_and_equal_threshold(self):
+        self.assertEqual(rules.parse_size("150GiB"), rules.parse_size(161061273600))
         self.assertEqual(rules.parse_size("1GiB"), 1024**3)
         self.assertEqual(rules.parse_size("1 GB"), 1000**3)
         result = rules.evaluate_requirement({"upload": 1024**3}, {"uploaded": "1GiB"})
@@ -224,6 +225,15 @@ class RequirementTest(unittest.TestCase):
         custom = [{"id": index, "name": f"等级{index}"} for index in range(9)]
         current, _ = rules.find_level("Nexus Master", custom)
         self.assertEqual(current["id"], 8)
+
+    def test_hdchina_export_name_matches_moviepilot(self):
+        overrides = json.loads(
+            (RULES_PATH.parent / "tools" / "site_name_overrides.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(overrides["hdchina"], "瓷器")
+        repository = rules.RuleRepository(RULES_DIR)
+        self.assertEqual(repository.match("瓷器")[0], "瓷器")
+        self.assertFalse((RULES_DIR / "hdchina.json").exists())
 
     def test_required_site_rules_match_database_names(self):
         repository = rules.RuleRepository(RULES_DIR)

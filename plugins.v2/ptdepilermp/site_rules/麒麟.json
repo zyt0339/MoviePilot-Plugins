@@ -29,7 +29,7 @@
       "groupType": "user",
       "privilege": "得到一个邀请名额；可以直接发布种子；可以查看NFO文档；可以查看用户列表；可以请求续种； 可以查看排行榜；可以查看其它用户的种子历史(如果用户隐私等级未设置为\"强\")； 可以删除自己上传的字幕",
       "interval": "P4W",
-      "downloaded": 53687091200,
+      "downloaded": "50GiB",
       "ratio": 2,
       "seedingBonus": 40000
     },
@@ -42,7 +42,7 @@
       "groupType": "user",
       "privilege": "Elite User及以上用户封存账号后不会被删除。",
       "interval": "P8W",
-      "downloaded": 128849018880,
+      "downloaded": "120GiB",
       "ratio": 3,
       "seedingBonus": 80000
     },
@@ -55,7 +55,7 @@
       "groupType": "user",
       "privilege": "得到两个邀请名额；可以在做种/下载/发布的时候选择匿名模式。",
       "interval": "P15W",
-      "downloaded": 322122547200,
+      "downloaded": "300GiB",
       "ratio": 4,
       "seedingBonus": 150000
     },
@@ -68,7 +68,7 @@
       "groupType": "user",
       "privilege": "  可以查看普通日志。",
       "interval": "P25W",
-      "downloaded": 536870912000,
+      "downloaded": "500GiB",
       "ratio": 5,
       "seedingBonus": 250000
     },
@@ -82,7 +82,7 @@
       "isKept": true,
       "privilege": "得到三个邀请名额；可以查看其它用户的评论、帖子历史。Veteran User及以上用户会永远保留账号。",
       "interval": "P40W",
-      "downloaded": 805306368000,
+      "downloaded": "750GiB",
       "ratio": 6,
       "seedingBonus": 400000
     },
@@ -96,7 +96,7 @@
       "isKept": true,
       "privilege": "可以更新过期的外部信息；可以查看Extreme User论坛",
       "interval": "P60W",
-      "downloaded": 1099511627776,
+      "downloaded": "1TiB",
       "ratio": 7,
       "seedingBonus": 600000
     },
@@ -110,7 +110,7 @@
       "isKept": true,
       "privilege": "得到五个邀请名额。",
       "interval": "P80W",
-      "downloaded": 4398046511104,
+      "downloaded": "4TiB",
       "ratio": 8,
       "seedingBonus": 800000
     },
@@ -124,7 +124,7 @@
       "isKept": true,
       "privilege": "得到十个邀请名额。",
       "interval": "P100W",
-      "downloaded": 10995116277760,
+      "downloaded": "10TiB",
       "ratio": 10,
       "seedingBonus": 1000000
     },

@@ -1,0 +1,87 @@
+{
+  "name": "YzYY",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Lv.1 引气境 (Qi Condensation)",
+      "privilege": "此为 PT 系统初始等级，需完成站点新人考核，发种需要审核。此等级 30 天不活动会被系统自动禁止。"
+    },
+    {
+      "id": 2,
+      "name": "Lv.2 凝脉境 (Meridian Formation)",
+      "privilege": "可无需审核直接发种。此等级 45 天不活跃会被系统自动禁止。",
+      "interval": "P4W",
+      "downloaded": "100GB",
+      "ratio": 2,
+      "uploads": 10
+    },
+    {
+      "id": 3,
+      "name": "Lv.3 结丹境 (Core Formation)",
+      "privilege": "权限同上。此等级 60 天不活跃会被系统自动禁止。",
+      "interval": "P8W",
+      "downloaded": "200GB",
+      "ratio": 3,
+      "uploads": 50
+    },
+    {
+      "id": 4,
+      "name": "Lv.4 元婴境 (Nascent Soul)",
+      "privilege": "可邀请他人加入本站。升级后自动获得 1 枚邀请。此等级 75 天不活跃会被系统自动禁止。",
+      "interval": "P12W",
+      "downloaded": "400GB",
+      "ratio": 4,
+      "uploads": 100
+    },
+    {
+      "id": 5,
+      "name": "Lv.5 化神境 (Divine Transformation)",
+      "privilege": "权限同上。升级后自动获得 2 枚邀请。此等级 90 天不活跃会被系统自动禁止。",
+      "interval": "P16W",
+      "downloaded": "800GB",
+      "ratio": 5,
+      "uploads": 150
+    },
+    {
+      "id": 6,
+      "name": "Lv.6 炼虚境 (Void Refinement)",
+      "isKept": true,
+      "privilege": "可永久保号。升级后自动获得 3 枚邀请。",
+      "interval": "P20W",
+      "downloaded": "1500GB",
+      "ratio": 6,
+      "uploads": 200
+    },
+    {
+      "id": 7,
+      "name": "Lv.7 合体境 (Dao Integration)",
+      "isKept": true,
+      "privilege": "权限同上。升级后自动获得 5 枚邀请。",
+      "interval": "P24W",
+      "downloaded": "2500GB",
+      "ratio": 7,
+      "uploads": 300
+    },
+    {
+      "id": 8,
+      "name": "Lv.8 渡劫境 (Tribulation Crossing)",
+      "isKept": true,
+      "privilege": "权限同上。升级后自动获得 10 枚邀请。",
+      "interval": "P28W",
+      "downloaded": "4000GB",
+      "ratio": 8,
+      "uploads": 500
+    },
+    {
+      "id": 9,
+      "name": "Lv.9 飞升境 (Ascension)",
+      "isKept": true,
+      "privilege": "豁免 HR 考核。升级后自动获得 15 枚邀请。",
+      "interval": "P32W",
+      "downloaded": "8000GB",
+      "ratio": 9,
+      "uploads": 1000
+    }
+  ]
+}

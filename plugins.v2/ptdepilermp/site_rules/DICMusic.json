@@ -5,10 +5,7 @@
     {
       "id": 1,
       "name": "User",
-      "privilege": "能够使用 RSS 订阅系统；具有论坛「茶话会」版块的阅读权限",
-      "interval": "P1W",
-      "uploaded": "0.1GiB",
-      "ratio": 0.1
+      "privilege": "能够使用 RSS 订阅系统；具有论坛「茶话会」版块的阅读权限"
     },
     {
       "id": 2,
@@ -57,7 +54,7 @@
       "isKept": true,
       "privilege": "首次赠送2枚永久邀请；每月获赠 2 枚临时邀请；佩戴4枚印记；创建4个私人合集；能够检查所有种子",
       "interval": "P8W",
-      "uploaded": "200GiB",
+      "uploaded": "375GiB",
       "ratio": 1.05
     },
     {

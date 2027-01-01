@@ -5,7 +5,8 @@
     {
       "id": 1,
       "name": "Phobos",
-      "privilege": "4下载槽"
+      "privilege": "4下载槽",
+      "ratio": 0.4
     },
     {
       "id": 2,

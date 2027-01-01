@@ -1,0 +1,87 @@
+{
+  "name": "Zenith",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 1,
+      "name": "User",
+      "privilege": "基础用户组（站点 Ratioless，但晋级仍按下方要求逐级考核）"
+    },
+    {
+      "id": 2,
+      "name": "Seeker",
+      "interval": "P2W",
+      "ratio": 0.69,
+      "alternative": [
+        {
+          "uploaded": "2TiB"
+        },
+        {
+          "seedingSize": "2TiB"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Bulker",
+      "interval": "P3W",
+      "ratio": 0.69,
+      "seedingTime": "P1W",
+      "alternative": [
+        {
+          "uploaded": "5TiB"
+        },
+        {
+          "seedingSize": "4TiB"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Climber",
+      "interval": "P3W",
+      "ratio": 0.69,
+      "seedingTime": "P1W",
+      "uploads": 2,
+      "alternative": [
+        {
+          "uploaded": "10TiB"
+        },
+        {
+          "seedingSize": "8TiB"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Force",
+      "interval": "P1M",
+      "ratio": 0.69,
+      "seedingTime": "P2W",
+      "uploads": 10,
+      "alternative": [
+        {
+          "uploaded": "15TiB"
+        },
+        {
+          "seedingSize": "15TiB"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Hoarder",
+      "interval": "P1M",
+      "ratio": 0.69,
+      "seedingTime": "P2W",
+      "alternative": [
+        {
+          "uploaded": "20TiB"
+        },
+        {
+          "seedingSize": "15TiB"
+        }
+      ]
+    }
+  ]
+}

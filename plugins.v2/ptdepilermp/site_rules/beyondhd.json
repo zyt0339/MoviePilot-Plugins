@@ -5,13 +5,13 @@
     {
       "id": 1,
       "name": "Recruit",
-      "privilege": "Can Download; Can rescue 5 torrents per day until 25 pending completion; Members in this class are capped at receiving 1,000 BP in gifts/tips per member.",
+      "privilege": "Can Download; Can rescue 256 GiB per day until 1024 GiB pending completion; Members in this class are capped at receiving 1,000 BP in gifts/tips per member.",
       "ratio": 0.25
     },
     {
       "id": 2,
       "name": "User",
-      "privilege": "Can Request Reseeds; Can Request Torrents; Can Remove HNRs (with BP); Bypass Upload Moderation; Change Avatar;Can rescue 6 torrents per day until 30 pending completion.",
+      "privilege": "Can Request Reseeds; Can Request Torrents; Can Remove HNRs (with BP); Bypass Upload Moderation; Change Avatar; Can rescue 256 GiB per day until 1024 GiB pending completion.",
       "interval": "P14D",
       "uploaded": "50GiB",
       "ratio": 0.25,
@@ -21,7 +21,7 @@
     {
       "id": 3,
       "name": "Member",
-      "privilege": "View Workhouse; View Internals; View Staff; View Site Stats; Change Title; Change About; Change Signature; Can rescue 10 torrents per day until 30 pending completion.",
+      "privilege": "View Workhouse; View Internals; View Staff; View Site Stats; Change Title; Change About; Change Signature; Can rescue 256 GiB per day until 1024 GiB pending completion.",
       "interval": "P1M",
       "uploaded": "400GiB",
       "ratio": 0.4,
@@ -32,7 +32,7 @@
     {
       "id": 4,
       "name": "Expert",
-      "privilege": "Send Invites; View Torrent Peers; View Torrent History; Change Profile Cover; Can rescue 11 torrents per day until 33 pending completion.",
+      "privilege": "Send Invites; View Torrent Peers; View Torrent History; Change Profile Cover; Can rescue 512 GiB per day until 2048 GiB pending completion.",
       "interval": "P3M",
       "uploaded": "800GiB",
       "ratio": 0.55,
@@ -43,7 +43,7 @@
     {
       "id": 5,
       "name": "Pro",
-      "privilege": "View Invite Forum; View Chat History; Can rescue 12 torrents per day until 36 pending completion.",
+      "privilege": "View Invite Forum; View Chat History; Can rescue 512 GiB per day until 2048 GiB pending completion.",
       "interval": "P6M",
       "uploaded": "1.25TiB",
       "ratio": 0.7,
@@ -55,7 +55,7 @@
     {
       "id": 6,
       "name": "Elite",
-      "privilege": "Can rescue 15 torrents per day until 45 pending completion. Receive 2 FL token(s) for every 30 days this class is retained.",
+      "privilege": "Can rescue 512 GiB per day until 2048 GiB pending completion. Receive 2 FL token(s) for every 30 days this class is retained.",
       "interval": "P9M",
       "uploaded": "2.5TiB",
       "ratio": 0.85,
@@ -67,7 +67,7 @@
     {
       "id": 7,
       "name": "Master",
-      "privilege": "View Torrent Changes; View Movie / TV Edits; Can rescue 16 torrents per day until 48 pending completion. Receive 2 FL token(s) for every 30 days this class is retained. Receive 25% discount on all downloads.",
+      "privilege": "View Torrent Changes; View Movie / TV Edits; Edit Movie / TV Details; Can rescue 768 GiB per day until 2048 GiB pending completion. Receive 2 FL token(s) for every 30 days this class is retained. Receive 25% discount on all downloads.",
       "interval": "P1Y",
       "uploaded": "8TiB",
       "ratio": 1,
@@ -79,7 +79,7 @@
     {
       "id": 8,
       "name": "King",
-      "privilege": "Edit Movie / TV Details; Can rescue 20 torrents per day until 60 pending completion. Receive 2 FL token(s) for every 30 days this class is retained. Receive 50% discount on all downloads.",
+      "privilege": "Can rescue 768 GiB per day until 3072 GiB pending completion. Receive 2 FL token(s) for every 30 days this class is retained. Receive 50% discount on all downloads.",
       "interval": "P2Y",
       "uploaded": "24TiB",
       "ratio": 1.25,
@@ -91,19 +91,21 @@
     {
       "id": 9,
       "name": "Emperor",
-      "privilege": "Can rescue 40 torrents per day until 120 pending completion. Receive 5 FL token(s) for every 30 days this class is retained. Receive 1 invite(s) for every 30 days this class is retained. Receive 100% discount on all downloads.",
+      "privilege": "Can rescue 2048 GiB per day until 8192 GiB pending completion. Receive 5 FL token(s) for every 30 days this class is retained. Receive 1 invite(s) for every 30 days this class is retained. Receive 100% discount on all downloads.",
       "interval": "P5Y",
+      "downloaded": "24TiB",
       "uploaded": "96TiB",
       "ratio": 4,
       "specialSeedingSize": "48TiB",
-      "seedingTime": "P123Y3M15D",
+      "seedingTime": "P10000Y",
       "averageSeedingTime": "P180D",
       "snatches": 10000
     },
     {
       "id": 100,
-      "name": "Pirater",
-      "groupType": "vip"
+      "name": "Pirate",
+      "groupType": "vip",
+      "privilege": "Bypass Upload Check; Members in this class and above can rescue 1024 GiB per day until 4096 GiB pending completion; Members in this class and above are immune from auto inactivity pruning."
     },
     {
       "id": 101,
@@ -118,12 +120,14 @@
     {
       "id": 103,
       "name": "Uploader",
-      "groupType": "vip"
+      "groupType": "vip",
+      "privilege": "HNR Immune; Receive 100% discount on all downloads."
     },
     {
       "id": 104,
       "name": "Internal",
-      "groupType": "vip"
+      "groupType": "vip",
+      "privilege": "HNR Immune; Receive 100% discount on all downloads."
     },
     {
       "id": 200,

@@ -25,12 +25,12 @@
     {
       "id": 5,
       "name": "Unsullied",
-      "privilege": "Can invite; Can see peers; Trusted uploader; Worthy; hawke-one Discord invite; Unsullied on hawke-one Discord with added perks"
+      "privilege": "Can invite; Can see peers; hawke-one Discord invite; Unsullied on hawke-one Discord with added perks"
     },
     {
       "id": 6,
       "name": "Targaryen",
-      "privilege": "Internal; Custom branding; Targaryen on hawke-one Discord with added perks"
+      "privilege": "Trusted uploader; Worthy; Internal; Custom branding; Targaryen on hawke-one Discord with added perks"
     }
   ]
 }

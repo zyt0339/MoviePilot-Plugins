@@ -3,14 +3,28 @@
   "is_dead": false,
   "levels": [
     {
+      "id": 0,
+      "name": "布衣",
+      "nameAka": [
+        "Peasant"
+      ],
+      "privilege": "初始等级"
+    },
+    {
       "id": 1,
-      "name": "User",
-      "privilege": "新用户的默认级别。只能在每周六中午12点至每周日晚上11点59分发布种子。"
+      "name": "看客",
+      "nameAka": [
+        "User"
+      ],
+      "privilege": "注册即获得；可求种、候选、评论、使用集市。"
     },
     {
       "id": 2,
-      "name": "Power User",
-      "privilege": "得到一个邀请名额；可以直接发布种子；可以查看NFO文档；可以查看用户列表；可以请求续种； 可以发送邀请； 可以查看排行榜；可以查看其它用户的种子历史(如果用户隐私等级未设置为\"强\")； 可以删除自己上传的字幕。",
+      "name": "熟客",
+      "nameAka": [
+        "Power User"
+      ],
+      "privilege": "可发布种子；首次升级奖励：永久邀请 × 1。",
       "interval": "P4W",
       "downloaded": "50GB",
       "ratio": 1.05,
@@ -18,8 +32,10 @@
     },
     {
       "id": 3,
-      "name": "Elite User",
-      "privilege": "Elite User及以上用户封存账号后不会被删除。",
+      "name": "雅士",
+      "nameAka": [
+        "Elite User"
+      ],
       "interval": "P8W",
       "downloaded": "120GB",
       "ratio": 1.55,
@@ -27,8 +43,11 @@
     },
     {
       "id": 4,
-      "name": "Crazy User",
-      "privilege": "得到两个邀请名额；可以在做种/下载/发布的时候选择匿名模式。",
+      "name": "戏痴",
+      "nameAka": [
+        "Crazy User"
+      ],
+      "privilege": "首次升级奖励：永久邀请 × 2。",
       "interval": "P15W",
       "downloaded": "300GB",
       "ratio": 2.05,
@@ -36,8 +55,10 @@
     },
     {
       "id": 5,
-      "name": "Insane User",
-      "privilege": "可以查看普通日志。",
+      "name": "戏狂",
+      "nameAka": [
+        "Insane User"
+      ],
       "interval": "P25W",
       "downloaded": "500GB",
       "ratio": 2.55,
@@ -45,9 +66,11 @@
     },
     {
       "id": 6,
-      "name": "Veteran User",
-      "isKept": true,
-      "privilege": "得到三个邀请名额；可以查看其它用户的评论、帖子历史。Veteran User及以上用户会永远保留账号。",
+      "name": "老票友",
+      "nameAka": [
+        "Veteran User"
+      ],
+      "privilege": "首次升级奖励：永久邀请 × 3。",
       "interval": "P40W",
       "downloaded": "750GB",
       "ratio": 3.05,
@@ -55,33 +78,111 @@
     },
     {
       "id": 7,
-      "name": "Extreme User",
-      "isKept": true,
-      "privilege": "可以更新过期的外部信息；可以查看Extreme User论坛。",
+      "name": "名票",
+      "nameAka": [
+        "Extreme User"
+      ],
       "interval": "P60W",
-      "downloaded": "1TB",
+      "downloaded": "1024GB",
       "ratio": 3.55,
       "seedingBonus": 600000
     },
     {
       "id": 8,
-      "name": "Ultimate User",
-      "isKept": true,
-      "privilege": "得到五个邀请名额。",
+      "name": "名角",
+      "nameAka": [
+        "Ultimate User"
+      ],
+      "privilege": "首次升级奖励：永久邀请 × 5。",
       "interval": "P80W",
-      "downloaded": "1.5TB",
+      "downloaded": "1536GB",
       "ratio": 4.05,
       "seedingBonus": 800000
     },
     {
       "id": 9,
-      "name": "Nexus Master",
-      "isKept": true,
-      "privilege": "得到十个邀请名额。",
+      "name": "台柱",
+      "nameAka": [
+        "Stage Master",
+        "Nexus Master"
+      ],
+      "privilege": "首次升级奖励：永久邀请 × 10。",
       "interval": "P100W",
-      "downloaded": "3TB",
+      "downloaded": "3072GB",
       "ratio": 4.55,
       "seedingBonus": 1000000
+    },
+    {
+      "id": 100,
+      "name": "贵宾",
+      "nameAka": [
+        "VIP"
+      ],
+      "groupType": "vip",
+      "privilege": "特殊等级，不参与自动升级；可使用资源界面、发送邀请。"
+    },
+    {
+      "id": 200,
+      "name": "养老族",
+      "nameAka": [
+        "Retiree"
+      ],
+      "groupType": "manager",
+      "privilege": "特殊等级，不参与自动升级。"
+    },
+    {
+      "id": 201,
+      "name": "发布员",
+      "nameAka": [
+        "Uploader"
+      ],
+      "groupType": "manager",
+      "privilege": "特殊等级，不参与自动升级；可发布官方区域。"
+    },
+    {
+      "id": 202,
+      "name": "组长",
+      "nameAka": [
+        "Team Leader"
+      ],
+      "groupType": "manager",
+      "privilege": "特殊等级，不参与自动升级。"
+    },
+    {
+      "id": 203,
+      "name": "总版主",
+      "nameAka": [
+        "Moderator"
+      ],
+      "groupType": "manager",
+      "privilege": "特殊等级，不参与自动升级。"
+    },
+    {
+      "id": 204,
+      "name": "管理员",
+      "nameAka": [
+        "Administrator"
+      ],
+      "groupType": "manager",
+      "privilege": "特殊等级，不参与自动升级。"
+    },
+    {
+      "id": 205,
+      "name": "系统管理员",
+      "nameAka": [
+        "Sysop"
+      ],
+      "groupType": "manager",
+      "privilege": "特殊等级，不参与自动升级。"
+    },
+    {
+      "id": 206,
+      "name": "站长",
+      "nameAka": [
+        "Staff Lead"
+      ],
+      "groupType": "manager",
+      "privilege": "特殊等级，不参与自动升级。"
     }
   ]
 }

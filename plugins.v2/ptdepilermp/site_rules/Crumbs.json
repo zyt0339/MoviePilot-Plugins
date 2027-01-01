@@ -1,0 +1,90 @@
+{
+  "name": "Crumbs",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Crumb",
+      "privilege": "高级搜索与 Top 10；给发布投票；参与 wiki 编辑；为发布添加艺术家"
+    },
+    {
+      "id": 2,
+      "name": "Power User",
+      "privilege": "可创建求种；创建/管理/订阅合集；个人合集；种子通知；收藏发布；发起论坛投票；ZIP 打包下载种子",
+      "interval": "P2W",
+      "trueUploaded": "250GiB",
+      "ratio": 1.05
+    },
+    {
+      "id": 3,
+      "name": "Elite",
+      "privilege": "高级 Top 10 统计；可编辑发布信息（含未识别发布）；重命名个人合集；可移除错误标签",
+      "interval": "P4W",
+      "trueUploaded": "500GiB",
+      "ratio": 1.05
+    },
+    {
+      "id": 4,
+      "name": "Super User",
+      "interval": "P8W",
+      "trueUploaded": "1TiB",
+      "ratio": 1.05
+    },
+    {
+      "id": 5,
+      "name": "Veteran",
+      "interval": "P15W",
+      "trueUploaded": "2.5TiB",
+      "ratio": 1.1
+    },
+    {
+      "id": 6,
+      "name": "Legend",
+      "interval": "P30W",
+      "trueUploaded": "5TiB",
+      "ratio": 1.15
+    },
+    {
+      "id": 100,
+      "name": "Donor",
+      "groupType": "vip",
+      "privilege": "捐赠者，独立于常规等级阶梯"
+    },
+    {
+      "id": 101,
+      "name": "VIP",
+      "groupType": "vip",
+      "privilege": "VIP（贵宾），独立于常规等级阶梯"
+    },
+    {
+      "id": 200,
+      "name": "Forum Moderator",
+      "groupType": "manager",
+      "privilege": "论坛版主（Staff allocated）"
+    },
+    {
+      "id": 201,
+      "name": "Moderator",
+      "groupType": "manager",
+      "privilege": "版主（Staff allocated）"
+    },
+    {
+      "id": 202,
+      "name": "Developer",
+      "groupType": "manager",
+      "privilege": "开发者（Staff allocated）"
+    },
+    {
+      "id": 203,
+      "name": "Administrator",
+      "groupType": "manager",
+      "privilege": "管理员（Staff allocated）"
+    },
+    {
+      "id": 204,
+      "name": "Sysop",
+      "groupType": "manager",
+      "privilege": "站点维护者（Staff allocated）"
+    }
+  ]
+}

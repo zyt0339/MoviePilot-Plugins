@@ -1,0 +1,57 @@
+{
+  "name": "vultu",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 0,
+      "name": "Leech",
+      "privilege": "分享率低于 0.4 且下载量达到 10 GiB 持续 14 天的降级状态；分享率恢复后回到 User"
+    },
+    {
+      "id": 1,
+      "name": "User"
+    },
+    {
+      "id": 2,
+      "name": "Member",
+      "interval": "P28D",
+      "trueUploaded": "1TiB",
+      "ratio": 1,
+      "seedingTime": "P30D"
+    },
+    {
+      "id": 3,
+      "name": "Elite",
+      "interval": "P84D",
+      "trueUploaded": "5TiB",
+      "ratio": 1,
+      "seedingTime": "P365D"
+    },
+    {
+      "id": 4,
+      "name": "Veteran",
+      "interval": "P182D",
+      "trueUploaded": "25TiB",
+      "ratio": 1,
+      "seedingTime": "P1825D"
+    },
+    {
+      "id": 5,
+      "name": "Legend",
+      "privilege": "每月邀请余额补足至 1",
+      "interval": "P273D",
+      "trueUploaded": "75TiB",
+      "ratio": 1,
+      "seedingTime": "P3650D"
+    },
+    {
+      "id": 6,
+      "name": "Immortal",
+      "privilege": "每月邀请余额补足至 1",
+      "interval": "P365D",
+      "trueUploaded": "150TiB",
+      "ratio": 1,
+      "seedingTime": "P7300D"
+    }
+  ]
+}

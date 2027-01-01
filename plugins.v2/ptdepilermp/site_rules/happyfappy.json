@@ -32,7 +32,8 @@
       "interval": "P16W",
       "uploaded": "10TB",
       "ratio": 2.5,
-      "uploads": 150
+      "uploads": 250,
+      "posts": 25
     },
     {
       "id": 5,
@@ -51,7 +52,8 @@
       "interval": "P28W",
       "uploaded": "50TB",
       "ratio": 7,
-      "uploads": 1000
+      "uploads": 1000,
+      "posts": 500
     }
   ]
 }

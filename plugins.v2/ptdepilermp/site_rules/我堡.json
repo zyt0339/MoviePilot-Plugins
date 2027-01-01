@@ -12,7 +12,7 @@
       "name": "Power User",
       "privilege": "可以查看NFO文档；可以查看用户列表；可以请求续种；可以查看排行榜；可以查看其它用户的种子历史(如果用户隐私等级未设置为\"强\")；可以删除自己上传的字幕。最多可以同时下载20个种子",
       "interval": "P5W",
-      "downloaded": 107374182400,
+      "downloaded": "100GiB",
       "ratio": 2
     },
     {
@@ -20,7 +20,7 @@
       "name": "Elite User",
       "privilege": "Elite User及以上用户封存账号后不会被删除。此等级及以上没有下载数限制。可以查看论坛Elite User(邀请交流版)",
       "interval": "P10W",
-      "downloaded": 375809638400,
+      "downloaded": "350GiB",
       "ratio": 2.5
     },
     {
@@ -28,7 +28,7 @@
       "name": "Crazy User",
       "privilege": "可以在做种/下载/发布的时候选择匿名模式",
       "interval": "P15W",
-      "downloaded": 536870912000,
+      "downloaded": "500GiB",
       "ratio": 3
     },
     {
@@ -36,7 +36,7 @@
       "name": "Insane User",
       "privilege": "可以查看普通日志",
       "interval": "P20W",
-      "downloaded": 1099511627776,
+      "downloaded": "1TiB",
       "ratio": 3.5
     },
     {
@@ -45,7 +45,7 @@
       "isKept": true,
       "privilege": "可以查看其它用户的评论、帖子历史。Veteran User及以上用户会永远保留账号",
       "interval": "P25W",
-      "downloaded": 2199023255552,
+      "downloaded": "2TiB",
       "ratio": 4
     },
     {
@@ -54,7 +54,7 @@
       "isKept": true,
       "privilege": "得到一个永久邀请；可以更新过期的外部信息",
       "interval": "P30W",
-      "downloaded": 4398046511104,
+      "downloaded": "4TiB",
       "ratio": 4.5
     },
     {
@@ -63,7 +63,7 @@
       "isKept": true,
       "privilege": "得到两个永久邀请",
       "interval": "P40W",
-      "downloaded": 6597069766656,
+      "downloaded": "6TiB",
       "ratio": 5
     },
     {
@@ -72,7 +72,7 @@
       "isKept": true,
       "privilege": "得到三个永久邀请",
       "interval": "P52W",
-      "downloaded": 8796093022208,
+      "downloaded": "8TiB",
       "ratio": 5.5
     },
     {

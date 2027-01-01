@@ -24,7 +24,7 @@
       "id": 3,
       "name": "Power User",
       "privilege": "20下载槽 发送邀请",
-      "interval": "P1M",
+      "interval": "P2W",
       "uploaded": "3TiB",
       "ratio": 1
     },
@@ -52,7 +52,7 @@
       "interval": "P3M",
       "ratio": 1,
       "seedingSize": "10TiB",
-      "averageSeedingTime": "P1M"
+      "averageSeedingTime": "P2M"
     },
     {
       "id": 7,

@@ -1,0 +1,112 @@
+{
+  "name": "HomieHelpdesk",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 0,
+      "name": "Leech",
+      "privilege": "上传种子；0下载槽"
+    },
+    {
+      "id": 1,
+      "name": "User",
+      "privilege": "上传种子；10下载槽",
+      "ratio": 0.4
+    },
+    {
+      "id": 2,
+      "name": "Homies",
+      "privilege": "上传种子；15下载槽",
+      "interval": "P1M",
+      "uploaded": "1TiB",
+      "ratio": 0.5,
+      "averageSeedingTime": "P1W"
+    },
+    {
+      "id": 3,
+      "name": "Super User",
+      "privilege": "上传种子；30下载槽",
+      "interval": "P1M",
+      "uploaded": "2TiB",
+      "ratio": 0.6,
+      "seedingSize": "1TiB",
+      "averageSeedingTime": "P2W"
+    },
+    {
+      "id": 4,
+      "name": "Specialist",
+      "privilege": "上传种子；发送邀请；50下载槽；IPTV Access；Games Access；Invite Forum Access",
+      "interval": "P6M",
+      "uploaded": "5TiB",
+      "ratio": 0.8,
+      "seedingSize": "1TiB",
+      "averageSeedingTime": "P3W",
+      "uploads": 1
+    },
+    {
+      "id": 5,
+      "name": "Extreme",
+      "privilege": "上传种子；发送邀请；50下载槽；IPTV Access；Games Access；Invite Forum Access",
+      "interval": "P8M",
+      "uploaded": "10TiB",
+      "ratio": 1,
+      "seedingSize": "10TiB",
+      "averageSeedingTime": "P1M",
+      "uploads": 5
+    },
+    {
+      "id": 6,
+      "name": "Seeder",
+      "privilege": "上传种子；发送邀请；50下载槽；IPTV Access；Games Access；Invite Forum Access",
+      "interval": "P2M",
+      "uploaded": "50TiB",
+      "ratio": 1,
+      "seedingSize": "50TiB",
+      "averageSeedingTime": "P1M"
+    },
+    {
+      "id": 7,
+      "name": "Insane User",
+      "privilege": "上传种子；发送邀请；100下载槽；Torrent moderation bypass；IPTV Access；Games Access；Invite Forum Access",
+      "interval": "P1Y",
+      "uploaded": "20TiB",
+      "ratio": 1.5,
+      "seedingSize": "20TiB",
+      "averageSeedingTime": "P2M",
+      "uploads": 10
+    },
+    {
+      "id": 8,
+      "name": "Legend",
+      "privilege": "上传种子；发送邀请；125下载槽；Torrent moderation bypass；IPTV Access；Games Access；Invite Forum Access",
+      "interval": "P15M",
+      "uploaded": "40TiB",
+      "ratio": 1.5,
+      "seedingSize": "40TiB",
+      "averageSeedingTime": "P6M",
+      "uploads": 15
+    },
+    {
+      "id": 9,
+      "name": "Veteran",
+      "privilege": "上传种子；发送邀请；150下载槽；Torrent moderation bypass；IPTV Access；Games Access；Invite Forum Access",
+      "interval": "P1Y",
+      "uploaded": "100TiB",
+      "ratio": 2,
+      "seedingSize": "50TiB",
+      "averageSeedingTime": "P6M",
+      "uploads": 20
+    },
+    {
+      "id": 10,
+      "name": "Archivist",
+      "privilege": "上传种子；发送邀请；无限下载槽；Freeleech；Torrent moderation bypass；IPTV Access；Games Access；Invite Forum Access",
+      "interval": "P2Y",
+      "uploaded": "100TiB",
+      "ratio": 2,
+      "seedingSize": "50TiB",
+      "averageSeedingTime": "P6M",
+      "uploads": 50
+    }
+  ]
+}

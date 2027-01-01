@@ -18,15 +18,8 @@
       "privilege": "10下载槽 上传种子",
       "interval": "P1M",
       "ratio": 0.6,
-      "averageSeedingTime": "P1W",
-      "alternative": [
-        {
-          "uploaded": "1TiB"
-        },
-        {
-          "seedingSize": "100GiB"
-        }
-      ]
+      "seedingSize": "100GiB",
+      "averageSeedingTime": "P1W"
     },
     {
       "id": 3,
@@ -34,15 +27,8 @@
       "privilege": "15下载槽 上传种子 发送邀请",
       "interval": "P2M",
       "ratio": 0.7,
-      "averageSeedingTime": "P2W",
-      "alternative": [
-        {
-          "uploaded": "5TiB"
-        },
-        {
-          "seedingSize": "500GiB"
-        }
-      ]
+      "seedingSize": "500GiB",
+      "averageSeedingTime": "P2W"
     },
     {
       "id": 4,

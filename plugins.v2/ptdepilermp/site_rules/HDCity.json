@@ -44,7 +44,7 @@
       "name": "主天使",
       "isKept": true,
       "privilege": "主天使及以上市民会永远保留账号。",
-      "interval": "P24W",
+      "interval": "P40W",
       "uploaded": "5TB",
       "ratio": 2.5
     },
@@ -53,7 +53,7 @@
       "name": "座天使",
       "isKept": true,
       "privilege": "",
-      "interval": "P36W",
+      "interval": "P60W",
       "uploaded": "10TB",
       "ratio": 2.6
     },

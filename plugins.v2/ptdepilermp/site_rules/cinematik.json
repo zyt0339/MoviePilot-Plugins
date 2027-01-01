@@ -59,7 +59,7 @@
     {
       "id": 8,
       "name": "FilmArchivist",
-      "privilege": "1000下载槽 访问邀请区 发送邀请 免疫HR 双倍上传 可以访问FilmArchivist论坛",
+      "privilege": "100下载槽 访问邀请区 发送邀请 免疫自动HnR警告 双倍上传 可以访问FilmArchivist论坛",
       "interval": "P90D",
       "ratio": 1,
       "seedingSize": "20TiB",

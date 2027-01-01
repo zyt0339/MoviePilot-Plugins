@@ -74,7 +74,7 @@
       "privilege": "Immunity from H&Rs & Special freeleech",
       "interval": "P3M",
       "uploaded": "400TB",
-      "ratio": 1.5,
+      "ratio": 2,
       "seedingSize": "40TB",
       "averageSeedingTime": "P2M",
       "uploads": 10

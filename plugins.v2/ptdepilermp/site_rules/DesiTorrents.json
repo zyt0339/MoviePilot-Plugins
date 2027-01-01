@@ -9,32 +9,53 @@
     {
       "id": 2,
       "name": "PowerUser",
-      "interval": "P4W",
-      "uploaded": "1TB"
+      "privilege": "Power User Special Forum Access",
+      "interval": "P1M",
+      "uploaded": "1TiB"
     },
     {
       "id": 3,
-      "name": "SuperUser",
-      "interval": "P8W",
-      "uploaded": "5TB"
+      "name": "Superuser",
+      "privilege": "Automatic torrent approvals; Super User Special Forum Access",
+      "interval": "P2M",
+      "uploaded": "5TiB"
     },
     {
       "id": 4,
       "name": "ExtremeUser",
-      "interval": "P13W",
-      "uploaded": "20TB"
+      "privilege": "Automatic torrent approvals; Invite forums",
+      "interval": "P3M",
+      "uploaded": "20TiB"
     },
     {
       "id": 5,
       "name": "InsaneUser",
-      "interval": "P26W",
-      "uploaded": "50TB"
+      "privilege": "Automatic torrent approvals; Invite forums",
+      "interval": "P6M",
+      "uploaded": "50TiB"
     },
     {
       "id": 6,
       "name": "Veteran",
-      "interval": "P52W",
-      "uploaded": "100TB"
+      "privilege": "Automatic torrent approvals; Invite forums",
+      "interval": "P1Y",
+      "uploaded": "100TiB"
+    },
+    {
+      "id": 7,
+      "name": "Seeder",
+      "privilege": "Automatic torrent approvals; Invite forums; Immunity to automated HnR warnings",
+      "interval": "P1M",
+      "seedingSize": "5TiB",
+      "averageSeedingTime": "P30D"
+    },
+    {
+      "id": 8,
+      "name": "Archivist",
+      "privilege": "Automatic torrent approvals; Invite forums; Immunity to automated HnR warnings; Global Freeleech; Global Double Upload",
+      "interval": "P6M",
+      "seedingSize": "20TiB",
+      "averageSeedingTime": "P90D"
     }
   ]
 }

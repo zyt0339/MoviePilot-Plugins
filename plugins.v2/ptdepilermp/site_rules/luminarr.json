@@ -10,7 +10,8 @@
     {
       "id": 1,
       "name": "User",
-      "privilege": "上传种子 3下载槽"
+      "privilege": "上传种子 3下载槽",
+      "ratio": 0.6
     },
     {
       "id": 2,
@@ -25,7 +26,7 @@
       "name": "Seeder",
       "privilege": "上传种子 10下载槽 发送邀请 自动通过候选",
       "interval": "P1M",
-      "uploaded": "5TiB",
+      "uploaded": "1TiB",
       "ratio": 0.8,
       "seedingSize": "5TiB",
       "averageSeedingTime": "P1M"
@@ -35,7 +36,7 @@
       "name": "Power User",
       "privilege": "上传种子 10下载槽 发送邀请 自动通过候选",
       "interval": "P1M",
-      "uploaded": "5TiB",
+      "uploaded": "1TiB",
       "ratio": 0.8,
       "uploads": 10
     },
@@ -44,7 +45,7 @@
       "name": "Archivist",
       "privilege": "上传种子 25下载槽 发送邀请 自动通过候选 访问邀请区 站免 免疫HR",
       "interval": "P3M",
-      "uploaded": "10TiB",
+      "uploaded": "5TiB",
       "ratio": 1,
       "seedingSize": "10TiB",
       "averageSeedingTime": "P2M"
@@ -54,7 +55,7 @@
       "name": "Elite",
       "privilege": "上传种子 25下载槽 发送邀请 自动通过候选 访问邀请区 站免 免疫HR",
       "interval": "P3M",
-      "uploaded": "10TiB",
+      "uploaded": "5TiB",
       "ratio": 1,
       "uploads": 50
     },
@@ -63,8 +64,8 @@
       "name": "DataHoarder",
       "privilege": "上传种子 50下载槽 发送邀请 自动通过候选 访问邀请区 站免 免疫HR 双倍上传",
       "interval": "P6M",
-      "uploaded": "25TiB",
-      "ratio": 1,
+      "uploaded": "10TiB",
+      "ratio": 2,
       "seedingSize": "20TiB",
       "averageSeedingTime": "P3M"
     },
@@ -73,8 +74,8 @@
       "name": "Torrent Master",
       "privilege": "上传种子 50下载槽 发送邀请 自动通过候选 访问邀请区 站免 免疫HR 双倍上传",
       "interval": "P6M",
-      "uploaded": "25TiB",
-      "ratio": 1,
+      "uploaded": "10TiB",
+      "ratio": 2,
       "uploads": 100
     },
     {
@@ -82,8 +83,8 @@
       "name": "Elite Torrent Master",
       "privilege": "上传种子 100下载槽 发送邀请 自动通过候选 访问邀请区 站免 免疫HR 双倍上传",
       "interval": "P1Y",
-      "uploaded": "50TiB",
-      "ratio": 1,
+      "uploaded": "25TiB",
+      "ratio": 5,
       "seedingSize": "20TiB",
       "averageSeedingTime": "P3M",
       "uploads": 100

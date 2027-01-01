@@ -1,0 +1,94 @@
+{
+  "name": "AnimeCove",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 0,
+      "name": "Leech",
+      "privilege": "分享率低于 0.6 的限制状态：下载槽 0"
+    },
+    {
+      "id": 1,
+      "name": "User",
+      "privilege": "下载槽 5；可上传种子",
+      "ratio": 0.6
+    },
+    {
+      "id": 2,
+      "name": "PowerUser",
+      "privilege": "下载槽 8；可上传种子",
+      "interval": "P1M",
+      "uploaded": "1TiB",
+      "ratio": 0.6,
+      "uploads": 5
+    },
+    {
+      "id": 3,
+      "name": "SuperUser",
+      "privilege": "下载槽 15；可上传种子",
+      "interval": "P2M",
+      "uploaded": "5TiB",
+      "ratio": 0.8,
+      "uploads": 15
+    },
+    {
+      "id": 4,
+      "name": "ExtremeUser",
+      "privilege": "下载槽 25；可上传种子；可发送邀请；可绕过种子审核",
+      "interval": "P3M",
+      "uploaded": "20TiB",
+      "ratio": 0.8,
+      "uploads": 30
+    },
+    {
+      "id": 5,
+      "name": "InsaneUser",
+      "privilege": "下载槽 50；可上传种子；可发送邀请；免费下载（Freeleech）；可绕过种子审核",
+      "interval": "P6M",
+      "uploaded": "50TiB",
+      "ratio": 1,
+      "uploads": 60
+    },
+    {
+      "id": 6,
+      "name": "Veteran",
+      "privilege": "下载槽无限；可上传种子；可发送邀请；免费下载（Freeleech）；免疫自动 H&R 警告；可绕过种子审核",
+      "interval": "P1Y",
+      "uploaded": "100TiB",
+      "ratio": 1,
+      "seedingSize": "20TiB",
+      "averageSeedingTime": "P6M",
+      "uploads": 100
+    },
+    {
+      "id": 200,
+      "name": "Parked",
+      "groupType": "manager",
+      "privilege": "主动暂停账号（长期离开时使用）：下载槽 0；免疫自动 H&R 警告"
+    },
+    {
+      "id": 201,
+      "name": "Junior Uploader",
+      "groupType": "manager",
+      "privilege": "下载槽 25；可上传种子；可发送邀请；免费下载（Freeleech）；可绕过种子审核"
+    },
+    {
+      "id": 202,
+      "name": "Uploader",
+      "groupType": "manager",
+      "privilege": "下载槽 50；可上传种子；可发送邀请；免费下载（Freeleech）；免疫自动 H&R 警告；可绕过种子审核"
+    },
+    {
+      "id": 203,
+      "name": "Trustee",
+      "groupType": "manager",
+      "privilege": "下载槽 50；可上传种子；可发送邀请；免费下载（Freeleech）；免疫自动 H&R 警告；可绕过种子审核"
+    },
+    {
+      "id": 204,
+      "name": "Internal",
+      "groupType": "manager",
+      "privilege": "下载槽无限；可上传种子；可发送邀请；免费下载（Freeleech）；免疫自动 H&R 警告；可绕过种子审核"
+    }
+  ]
+}

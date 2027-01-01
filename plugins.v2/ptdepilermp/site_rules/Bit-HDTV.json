@@ -1,0 +1,41 @@
+{
+  "name": "Bit-HDTV",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Power User",
+      "privilege": "Can view torrent seeders and leechers in torrent details, NFO files and Power User forum; ability to set anonymous for seeding/leeching/uploading.",
+      "interval": "P5W",
+      "downloaded": "50GB",
+      "uploaded": "50GB",
+      "ratio": 1.05
+    },
+    {
+      "id": 2,
+      "name": "Elite User",
+      "privilege": "Can view Top 10 and Log; get 3 invites; ability to set anonymous for seeding/leeching/uploading; access to Invites Forum Thread; ability to send invites.",
+      "interval": "P10W",
+      "downloaded": "100GB",
+      "uploaded": "200GB",
+      "ratio": 2.05
+    },
+    {
+      "id": 3,
+      "name": "Insane User",
+      "interval": "P15W",
+      "downloaded": "150GB",
+      "uploaded": "500GB",
+      "ratio": 3.05
+    },
+    {
+      "id": 4,
+      "name": "Veteran User",
+      "privilege": "Ability to set custom title in profile; access to Veteran forum.",
+      "interval": "P20W",
+      "downloaded": "250GB",
+      "uploaded": "1TB",
+      "ratio": 4.05
+    }
+  ]
+}

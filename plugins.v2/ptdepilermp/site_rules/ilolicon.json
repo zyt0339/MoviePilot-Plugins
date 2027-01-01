@@ -18,9 +18,8 @@
       "id": 3,
       "name": "有点经验的魔法少女",
       "groupType": "user",
-      "privilege": "可以发布趣味盒内容。",
+      "privilege": "可以发布趣味盒内容。可以访问特别区。",
       "interval": "P5W",
-      "downloaded": "50GB",
       "ratio": 1.05,
       "seedingBonus": 50000
     },

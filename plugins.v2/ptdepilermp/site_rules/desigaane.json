@@ -12,8 +12,8 @@
       "name": "Member",
       "privilege": "Invites",
       "interval": "P1W",
-      "uploaded": "10B",
-      "ratio": 0.6
+      "uploaded": "10GiB",
+      "ratio": 0.7
     },
     {
       "id": 3,
@@ -21,7 +21,7 @@
       "privilege": "",
       "interval": "P2W",
       "uploaded": "25GB",
-      "ratio": 0.65,
+      "ratio": 1.05,
       "uploads": 5
     },
     {
@@ -30,7 +30,7 @@
       "privilege": "",
       "interval": "P4W",
       "uploaded": "100GB",
-      "ratio": 0.65,
+      "ratio": 1.05,
       "uploads": 50
     },
     {
@@ -39,26 +39,35 @@
       "privilege": "",
       "interval": "P8W",
       "uploaded": "500GB",
-      "ratio": 0.65,
+      "ratio": 1.05,
       "uploads": 500
     },
     {
       "id": 6,
-      "name": "Power TM",
+      "name": "Power Torrent Master",
       "privilege": "",
       "interval": "P8W",
       "uploaded": "500GB",
-      "ratio": 0.65,
+      "ratio": 1.05,
       "uploads": 500
     },
     {
       "id": 7,
-      "name": "Elite TM",
+      "name": "Elite Torrent Master",
       "privilege": "",
       "interval": "P8W",
       "uploaded": "500GB",
-      "ratio": 0.65,
+      "ratio": 1.05,
       "uploads": 500
+    },
+    {
+      "id": 8,
+      "name": "Ultimate Torrent Master",
+      "privilege": "Can view search past page 20.",
+      "interval": "P8W",
+      "uploaded": "2TB",
+      "ratio": 1.05,
+      "uploads": 2000
     }
   ]
 }

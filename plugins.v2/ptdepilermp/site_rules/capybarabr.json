@@ -9,12 +9,17 @@
     },
     {
       "id": 2,
+      "name": "Morcego",
+      "privilege": "不免疫不活跃清理；不能发送邀请"
+    },
+    {
+      "id": 3,
       "name": "Capivarinha",
       "privilege": "5下载槽 上传种子",
       "ratio": 1
     },
     {
-      "id": 3,
+      "id": 4,
       "name": "Arara",
       "privilege": "25下载槽 上传种子 发送邀请",
       "interval": "P1M",
@@ -23,8 +28,8 @@
       "averageSeedingTime": "P3D"
     },
     {
-      "id": 4,
-      "name": "Mico-Leao",
+      "id": 5,
+      "name": "Mico-Leão",
       "privilege": "25下载槽 上传种子 发送邀请",
       "interval": "P3M",
       "uploaded": "5TiB",
@@ -32,7 +37,7 @@
       "averageSeedingTime": "P1W"
     },
     {
-      "id": 5,
+      "id": 6,
       "name": "Onça",
       "privilege": "25下载槽 上传种子 发送邀请",
       "interval": "P6M",
@@ -41,43 +46,43 @@
       "averageSeedingTime": "P2W6D"
     },
     {
-      "id": 6,
+      "id": 7,
       "name": "Tatu",
       "privilege": "25下载槽 上传种子 发送邀请",
       "interval": "P9M",
       "uploaded": "50TiB",
       "ratio": 1,
-      "averageSeedingTime": "P1M"
+      "averageSeedingTime": "P30D"
     },
     {
-      "id": 7,
+      "id": 8,
       "name": "Caramelo",
       "privilege": "30下载槽 上传种子 发送邀请",
       "interval": "P12M",
       "uploaded": "70TiB",
       "ratio": 1,
-      "averageSeedingTime": "P2M"
-    },
-    {
-      "id": 8,
-      "name": "Lobo-Guara",
-      "privilege": "30下载槽 上传种子 发送邀请 双倍计算上传量",
-      "interval": "P1Y5M",
-      "uploaded": "100TiB",
-      "ratio": 1,
-      "averageSeedingTime": "P3M"
+      "averageSeedingTime": "P60D"
     },
     {
       "id": 9,
-      "name": "Capivara-Master",
-      "privilege": "50下载槽 上传种子 发送邀请 双倍计算上传量",
-      "interval": "P1Y11M",
-      "uploaded": "200TiB",
+      "name": "Lobo-Guara",
+      "privilege": "30下载槽 上传种子 发送邀请 双倍计算上传量",
+      "interval": "P1Y6M",
+      "uploaded": "100TiB",
       "ratio": 1,
-      "averageSeedingTime": "P6M"
+      "averageSeedingTime": "P90D"
     },
     {
       "id": 10,
+      "name": "Capivara Master",
+      "privilege": "50下载槽 上传种子 发送邀请 双倍计算上传量",
+      "interval": "P2Y",
+      "uploaded": "200TiB",
+      "ratio": 1,
+      "averageSeedingTime": "P180D"
+    },
+    {
+      "id": 11,
       "name": "Tartaruga",
       "groupType": "user",
       "privilege": "不限下载槽 上传种子 发送邀请 不计算下载量 双倍计算上传量",

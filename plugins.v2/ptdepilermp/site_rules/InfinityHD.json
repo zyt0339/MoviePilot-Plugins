@@ -1,0 +1,149 @@
+{
+  "name": "InfinityHD",
+  "is_dead": false,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Flicker",
+      "privilege": "分享率低于 0.40 时锁定新下载，回到 0.40 以上解锁"
+    },
+    {
+      "id": 2,
+      "name": "Stardust",
+      "privilege": "基础用户组",
+      "ratio": 0.4
+    },
+    {
+      "id": 3,
+      "name": "Protostar",
+      "interval": "P2W",
+      "uploaded": "100GiB",
+      "ratio": 0.5,
+      "seedingTime": "P1W"
+    },
+    {
+      "id": 4,
+      "name": "Asteroid",
+      "interval": "P2M",
+      "ratio": 0.6,
+      "seedingSize": "250GiB",
+      "seedingTime": "P2W"
+    },
+    {
+      "id": 5,
+      "name": "Spark",
+      "privilege": "或月上传 5 条",
+      "interval": "P1M",
+      "ratio": 0.75,
+      "uploads": 50,
+      "alternative": [
+        {
+          "seedingSize": "100GiB"
+        },
+        {
+          "uploaded": "250GiB"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Moon",
+      "interval": "P3M",
+      "ratio": 0.75,
+      "seedingSize": "500GiB",
+      "seedingTime": "P1M"
+    },
+    {
+      "id": 7,
+      "name": "Beacon",
+      "privilege": "或月上传 10 条",
+      "interval": "P2M",
+      "ratio": 1,
+      "seedingTime": "P2W",
+      "uploads": 75,
+      "alternative": [
+        {
+          "seedingSize": "250GiB"
+        },
+        {
+          "uploaded": "500GiB"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Planet",
+      "interval": "P4M",
+      "ratio": 1,
+      "seedingSize": "1TiB",
+      "seedingTime": "P1M14D"
+    },
+    {
+      "id": 9,
+      "name": "Flare",
+      "privilege": "或月上传 20 条",
+      "interval": "P3M",
+      "ratio": 1,
+      "seedingTime": "P3W",
+      "uploads": 100,
+      "alternative": [
+        {
+          "seedingSize": "500GiB"
+        },
+        {
+          "uploaded": "1TiB"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Gas Giant",
+      "interval": "P6M",
+      "ratio": 1,
+      "seedingSize": "2.5TiB",
+      "seedingTime": "P2M"
+    },
+    {
+      "id": 11,
+      "name": "Nova",
+      "privilege": "或月上传 30 条",
+      "interval": "P4M",
+      "ratio": 1.5,
+      "seedingTime": "P1M",
+      "uploads": 250,
+      "alternative": [
+        {
+          "seedingSize": "1TiB"
+        },
+        {
+          "uploaded": "2.5TiB"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Black Hole",
+      "interval": "P1Y",
+      "ratio": 1.5,
+      "seedingSize": "16TiB",
+      "seedingTime": "P3M"
+    },
+    {
+      "id": 13,
+      "name": "Supernova",
+      "privilege": "或月上传 50 条",
+      "interval": "P9M",
+      "ratio": 2,
+      "seedingTime": "P2M",
+      "uploads": 500,
+      "alternative": [
+        {
+          "seedingSize": "10TiB"
+        },
+        {
+          "uploaded": "25TiB"
+        }
+      ]
+    }
+  ]
+}

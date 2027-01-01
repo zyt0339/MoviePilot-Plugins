@@ -38,9 +38,9 @@
       "name": "Fanatic",
       "privilege": "Can have 1 personal collage; Receives periodic invites (max 1)",
       "interval": "P3M",
-      "uploaded": "1TiB",
-      "ratio": 1,
-      "bonus": 25000,
+      "uploaded": "2TiB",
+      "ratio": 1.5,
+      "bonus": 100000,
       "uploads": 5,
       "alternative": [
         {
@@ -54,7 +54,7 @@
     {
       "id": 5,
       "name": "Elite",
-      "privilege": "Can have a up to 2 personal collages; Can edit film descriptions/trailers; Receives periodic invites (max 2)",
+      "privilege": "Can have a up to 2 personal collages; Can foster additional torrents; Receives periodic invites (max 2)",
       "interval": "P6M",
       "uploaded": "5TiB",
       "ratio": 2.5,
@@ -72,9 +72,9 @@
     {
       "id": 6,
       "name": "Guru",
-      "privilege": "Immune from being put on ratio watch; Receives periodic invites (max 4)",
+      "privilege": "Immune from being put on ratio watch; Can foster additional torrents; Receives periodic invites (max 4)",
       "interval": "P1Y",
-      "uploaded": "5TiB",
+      "uploaded": "8TiB",
       "ratio": 3,
       "bonus": 500000,
       "uploads": 25,
@@ -90,7 +90,7 @@
     {
       "id": 7,
       "name": "Torrent Master",
-      "privilege": "Can have a up to 3 personal collages; Can edit torrents",
+      "privilege": "Can have a up to 3 personal collages; Can edit any torrent; Can foster additional torrents; Inactivity immunity",
       "interval": "P2Y",
       "uploaded": "10TiB",
       "ratio": 3.5,
