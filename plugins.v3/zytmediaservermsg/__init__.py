@@ -240,31 +240,40 @@ class ZYTMediaServerMsg(_PluginBase):
         """
         pass
 
-    def _get_emby_user_options(self) -> List[dict]:
-        """读取所有已配置 Emby 的用户名，失败时保留已选用户供取消勾选。"""
+    def _get_user_options(self) -> List[dict]:
+        """读取 Emby、Jellyfin、Plex 的用户名，失败时保留已选用户。"""
         names = dict.fromkeys(self._ignore_usernames or [])
         try:
-            services = MediaServerHelper().get_services(type_filter="emby")
+            services = MediaServerHelper().get_services()
         except Exception:
-            logger.warning("获取 Emby 服务列表失败，保留已选忽略用户")
+            logger.warning("获取媒体服务器列表失败，保留已选忽略用户")
             services = {}
         for service in services.values():
+            if service.type not in ("emby", "jellyfin", "plex"):
+                continue
             response = None
             try:
-                response = service.instance.get_data(url="[HOST]Users?api_key=[APIKEY]")
+                if service.type == "plex":
+                    response = service.instance.get_data(endpoint="/accounts")
+                else:
+                    response = service.instance.get_data(url="[HOST]Users?api_key=[APIKEY]")
                 if response is None or response.status_code != 200:
-                    logger.warning("获取 Emby 用户列表失败，请检查连接与用户管理权限")
+                    logger.warning("获取媒体服务器用户列表失败，请检查连接与用户管理权限")
                     continue
                 users = response.json()
+                if service.type == "plex":
+                    container = users.get("MediaContainer") if isinstance(users, dict) else None
+                    users = container.get("Account", []) if isinstance(container, dict) else None
                 if not isinstance(users, list):
-                    logger.warning("Emby 用户列表格式异常，保留已选忽略用户")
+                    logger.warning("媒体服务器用户列表格式异常，保留已选忽略用户")
                     continue
                 for user in users:
-                    name = user.get("Name") if isinstance(user, dict) else None
+                    field = "name" if service.type == "plex" else "Name"
+                    name = user.get(field) if isinstance(user, dict) else None
                     if isinstance(name, str) and name:
                         names[name] = None
             except Exception:
-                logger.warning("获取 Emby 用户列表失败，保留已选忽略用户")
+                logger.warning("获取媒体服务器用户列表失败，保留已选忽略用户")
             finally:
                 if response is not None:
                     response.close()
@@ -434,7 +443,7 @@ class ZYTMediaServerMsg(_PluginBase):
                                             'multiple': True,
                                             'chips': True,
                                             'clearable': True,
-                                            'items': self._get_emby_user_options(),
+                                            'items': self._get_user_options(),
                                             'hint': '勾选的用户不会发送通知',
                                             'persistent-hint': True
                                         }
