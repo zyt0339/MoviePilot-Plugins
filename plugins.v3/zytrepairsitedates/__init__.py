@@ -26,7 +26,7 @@ class ZYTRepairSiteDates(_PluginBase):
     plugin_desc = "修复站点数据为0的天数,用前一天数据填充"
     plugin_icon = "database.png"
     plugin_version = "2.0.0"
-    plugin_author = "zyt"
+    plugin_author = "zyt0339"
     author_url = "https://github.com/zyt0339/MoviePilot-Plugins/"
     plugin_config_prefix = "zytrepairsitedates_"
     plugin_order = 4

@@ -28,7 +28,7 @@ class ZYTCloudflareIP(_PluginBase):
     # 插件版本
     plugin_version = "1.0.2"
     # 插件作者
-    plugin_author = "zyt"
+    plugin_author = "zyt0339"
     # 作者主页
     author_url = "https://github.com/zyt0339/MoviePilot-Plugins/"
     # 插件配置项ID前缀

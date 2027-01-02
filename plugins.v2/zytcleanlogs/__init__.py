@@ -23,7 +23,7 @@ class ZYTCleanLogs(_PluginBase):
     # 插件版本
     plugin_version = "1.1.3"
     # 插件作者
-    plugin_author = "zyt"
+    plugin_author = "zyt0339"
     # 作者主页
     author_url = "https://github.com/honue"
     # 插件配置项ID前缀
